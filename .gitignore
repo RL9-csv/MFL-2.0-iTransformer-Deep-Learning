@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+*.pt
+*.npy
+*.npz
+*.csv
+*.ipynb
+!from_scratch.ipynb
+.ipynb_checkpoints/
